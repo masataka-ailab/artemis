@@ -1,0 +1,14 @@
+node_modules
+.next
+dist
+.git
+.gitignore
+*.md
+!README.md
+.env
+.env.*
+.DS_Store
+coverage
+.vitest
+*.log
+docker-compose*.yml
